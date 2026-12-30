@@ -9,8 +9,7 @@ I learned about various different components, like a potentiometer, from this pr
 ## Pictures of my beautiful ducky
 ### 3D Render:
 <img width="659" height="626" alt="Screenshot 2026-07-09 at 10 30 52 AM" src="https://github.com/user-attachments/assets/bc4b3498-2659-41be-98e7-8d429c59ae10" />
-yay
-### Routed PCB:
+## Routed PCB:
 <img width="659" height="617" alt="Screenshot 2026-07-09 at 10 30 10 AM" src="https://github.com/user-attachments/assets/68f00c1c-3bda-4200-b3b7-e24cf7511748" />
 yay
 ### Schematic:
