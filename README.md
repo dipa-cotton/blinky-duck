@@ -7,11 +7,11 @@ I wanted to create this project to learn more about the fundamentals of PCB desi
 I learned about various different components, like a potentiometer, from this project, and I believe my skills have improved with this mini ducky <3
 
 ## Pictures of my beautiful ducky
-3D Render:
+### 3D Render:
 <img width="659" height="626" alt="Screenshot 2026-07-09 at 10 30 52 AM" src="https://github.com/user-attachments/assets/bc4b3498-2659-41be-98e7-8d429c59ae10" />
-Routed PCB:
+### Routed PCB:
 <img width="659" height="617" alt="Screenshot 2026-07-09 at 10 30 10 AM" src="https://github.com/user-attachments/assets/68f00c1c-3bda-4200-b3b7-e24cf7511748" />
-Schematic:
+### Schematic:
 <img width="1035" height="677" alt="Screenshot 2026-04-12 124143" src="https://github.com/user-attachments/assets/f221a324-5afe-49f4-bc16-e790d103fa48" />
 
 ## BOM:
