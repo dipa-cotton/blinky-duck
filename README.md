@@ -15,11 +15,12 @@ Schematic:
 <img width="1035" height="677" alt="Screenshot 2026-04-12 124143" src="https://github.com/user-attachments/assets/f221a324-5afe-49f4-bc16-e790d103fa48" />
 
 ## BOM:
-<img width="1576" height="834" alt="image" src="https://github.com/user-attachments/assets/bf1cac28-2624-4e18-97e8-02a981a54795" />
-	
 | Component | Category | Price | Vendor / Link |
 | :--- | :--- | :--- | :--- |
 | PCB | - | $5.00 | [JLCPCB](https://jlcpcb.com/) |
 | Polarized Capacitor | PCB | $3.00 | [AliExpress](https://www.aliexpress.com/) |
 | Potentiometer/Variable Resistor | PCB | $2.00 | [AliExpress](https://www.aliexpress.com/) |
 | ICM7555 | PCB | $3.00 | [AliExpress](https://www.aliexpress.com/) |
+### picture of my cart:
+<img width="1576" height="834" alt="image" src="https://github.com/user-attachments/assets/bf1cac28-2624-4e18-97e8-02a981a54795" />
+	
