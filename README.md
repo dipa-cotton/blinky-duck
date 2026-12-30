@@ -17,7 +17,9 @@ Schematic:
 ## BOM:
 <img width="1576" height="834" alt="image" src="https://github.com/user-attachments/assets/bf1cac28-2624-4e18-97e8-02a981a54795" />
 	
-PCB	-	$5.00	-	JLCPCB	
-Polarized Capacitor	PCB -	$3.00	-	AliExpress	
-Potentiometer/Variable Resistor	PCB -	$2.00	-	AliExpress	
-ICM7555	PCB -	$3.00	-	AliExpress
+| Component | Category | Price | Vendor / Link |
+| :--- | :--- | :--- | :--- |
+| PCB | - | $5.00 | [JLCPCB](https://jlcpcb.com/) |
+| Polarized Capacitor | PCB | $3.00 | [AliExpress](https://www.aliexpress.com/) |
+| Potentiometer/Variable Resistor | PCB | $2.00 | [AliExpress](https://www.aliexpress.com/) |
+| ICM7555 | PCB | $3.00 | [AliExpress](https://www.aliexpress.com/) |
